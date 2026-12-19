@@ -38,6 +38,47 @@ actionable business recommendations.
 | Customer Satisfaction Rate | 77.05% |
 | Average Review Score | 4.09 / 5 |
 
+---
+
+## Key Visualizations
+
+### Delivery Performance and Customer Satisfaction
+
+![Delivery Satisfaction](visuals/delivery_satisfaction.png)
+
+Orders delivered on time or early received an average review
+score of 4.29, compared with 2.27 for late deliveries.
+
+### Order Value Distribution
+
+![Order Price Distribution](visuals/order_price_distribution.png)
+
+Order values exhibit a right-skewed distribution, with a
+relatively small number of high-value orders.
+
+### Top 10 Product Categories
+
+![Top Categories](visuals/top_categories.png)
+
+Home and lifestyle products are among the most frequently
+ordered product categories.
+
+### Payment Method Distribution
+
+![Payment Distribution](visuals/payment_distribution.png)
+
+Credit cards account for approximately 74.68% of orders
+with recorded payment information.
+
+### Correlation Analysis
+
+![Correlation Heatmap](visuals/correlation_heatmap.png)
+
+Longer delivery times and greater delays are associated
+with lower customer review scores.
+
+---
+
 ### Key Findings
 
 - **Sales Concentration:** 7.94% of delivered orders accounted
